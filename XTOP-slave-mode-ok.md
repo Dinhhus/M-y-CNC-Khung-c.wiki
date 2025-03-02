@@ -17,3 +17,7 @@ dây đen - 2
 ![image](https://github.com/user-attachments/assets/b1d8c070-ac1f-4ca5-9866-49db58fdd9ad)
 
 Dùng ID của PLC trong HMI properties setup mới lạ.
+
+Trong Visual Studio 
+
+![image](https://github.com/user-attachments/assets/9b3dcb95-9d43-4474-8001-34592e83db1a)
