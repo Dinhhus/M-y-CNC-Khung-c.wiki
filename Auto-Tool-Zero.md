@@ -1,3 +1,4 @@
+********* 
 'Z Zero Probe Script 20180215 KOU
 'Place the Z Probe on top of the stock
 'Z = 0 will be set on top of the stock after the routine finishes successfully
@@ -27,7 +28,7 @@ If GetOemLed(825)=0 And ZRetract > ZProbeThickness + 0.0 Then   'If the Z Probe 
    Code "G4 P0.5"                   'Wait 0.5 sec before routine continues
    Code "F200"
    Code "G31 Z" &MaxMove               'Straight Probe Move, Z Axis will start to move MaxMove down or
-                        'until it touches Z Zero Probe at Speed F********* 
+                        'until it touches Z Zero Probe at Speed F
    
    While IsMoving() = 1                'Wait until Z Axis touches the Z Zero Probe
       Sleep(50)               'Sleep in 50ms to let the Z Axis advance
